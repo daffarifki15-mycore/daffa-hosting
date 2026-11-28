@@ -1,0 +1,9 @@
+{
+  "name": "daffa-hosting",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hosting lokal sederhana untuk website HTML, CSS, dan JavaScript",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

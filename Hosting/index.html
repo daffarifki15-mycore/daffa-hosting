@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Daffa Hosting</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <main class="page-shell">
+        <header class="topbar">
+            <a class="brand" href="/" aria-label="Daffa Hosting beranda">
+                <span class="brand-mark" aria-hidden="true">D</span>
+                <span>Daffa <span class="brand-light">Hosting</span></span>
+            </a>
+            <span class="service-status"><span class="status-dot"></span> Hosting aktif</span>
+        </header>
+
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">PUBLISH YOUR NEXT IDEA</p>
+                <h1>Website kamu,<br><span>langsung online.</span></h1>
+                <p class="hero-description">Unggah file website dan lihat hasilnya dalam hitungan detik. Simpel, cepat, tanpa konfigurasi.</p>
+                <div class="hero-note">
+                    <span class="note-icon" aria-hidden="true">i</span>
+                    <span>Siapkan <code>index.html</code>. File <code>style.css</code> dan <code>script.js</code> akan langsung digunakan jika tersedia.</span>
+                </div>
+            </div>
+
+            <section class="upload-card" aria-labelledby="upload-title">
+                <div class="card-heading">
+                    <div class="upload-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M5 14.5v3A2.5 2.5 0 0 0 7.5 20h9a2.5 2.5 0 0 0 2.5-2.5v-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <div>
+                        <p class="eyebrow">MULAI HOSTING</p>
+                        <h2 id="upload-title">Upload website</h2>
+                    </div>
+                </div>
+
+                <form id="upload-form">
+                    <label class="field-label" for="site-name">Nama website <span>(opsional)</span></label>
+                    <div class="name-field">
+                        <span class="name-prefix">sites /</span>
+                        <input id="site-name" name="name" type="text" maxlength="48" placeholder="website-keren" autocomplete="off">
+                    </div>
+
+                    <p class="field-label file-label">File website <span class="file-hint">HTML, CSS, JS</span></p>
+                    <div class="file-picker">
+                        <label class="picker-option" for="file-input">
+                            <span class="picker-symbol" aria-hidden="true">＋</span>
+                            <span><strong>Pilih file</strong><small>Pilih file satu per satu</small></span>
+                        </label>
+                        <label class="picker-option" for="folder-input">
+                            <span class="picker-symbol folder-symbol" aria-hidden="true">↥</span>
+                            <span><strong>Pilih folder</strong><small>Ambil file dari folder</small></span>
+                        </label>
+                    </div>
+                    <input class="visually-hidden" id="file-input" type="file" accept=".html,.css,.js" multiple>
+                    <input class="visually-hidden" id="folder-input" type="file" accept=".html,.css,.js" multiple webkitdirectory directory>
+
+                    <ul id="file-list" class="file-list" aria-live="polite">
+                        <li class="empty-files">Belum ada file yang dipilih</li>
+                    </ul>
+
+                    <button class="submit-button" id="submit-button" type="submit">
+                        <span>Deploy website</span>
+                        <span class="button-arrow" aria-hidden="true">→</span>
+                    </button>
+                    <p id="upload-message" class="upload-message" role="status" aria-live="polite"></p>
+                </form>
+                <p class="upload-footnote"><span aria-hidden="true">⌁</span> Maksimal 2 MB per file</p>
+            </section>
+        </section>
+
+        <section class="sites-section" aria-labelledby="sites-title">
+            <div class="sites-heading">
+                <div>
+                    <p class="eyebrow">PUNYA KAMU</p>
+                    <h2 id="sites-title">Website kamu</h2>
+                </div>
+                <span id="site-count" class="site-count">Memuat...</span>
+            </div>
+            <div id="sites-list" class="sites-list" aria-live="polite">
+                <p class="sites-empty">Memuat daftar website...</p>
+            </div>
+            <p id="sites-message" class="sites-message" role="status" aria-live="polite"></p>
+        </section>
+
+        <footer class="footer">
+            <span>© 2026 Daffa Hosting</span>
+            <span>Made for the web <span class="footer-heart" aria-hidden="true">♥</span></span>
+        </footer>
+    </main>
+    <script src="/script.js" defer></script>
+</body>
+</html>
